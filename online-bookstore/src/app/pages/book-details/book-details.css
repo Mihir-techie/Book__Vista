@@ -1,0 +1,23 @@
+.book-details{
+
+text-align:center;
+padding:40px;
+
+}
+
+.book-details img{
+
+width:200px;
+margin-bottom:20px;
+
+}
+
+button{
+
+padding:10px 15px;
+background:black;
+color:white;
+border:none;
+cursor:pointer;
+
+}
